@@ -9,11 +9,11 @@
 <!-- releases:start -->
 | 平台 | 架构 | Stable | Extended Stable |
 |---|---|---|---|
-| Windows | X86 | [158.0.8127.108](https://github.com/ayanamist/chrome_installer/releases/tag/158.0.8127.108) | [156.0.8078.114](https://github.com/ayanamist/chrome_installer/releases/tag/156.0.8078.114) |
-| Windows | X64 | [158.0.8127.108](https://github.com/ayanamist/chrome_installer/releases/tag/158.0.8127.108) | [156.0.8078.114](https://github.com/ayanamist/chrome_installer/releases/tag/156.0.8078.114) |
-| Windows | ARM64 | [158.0.8127.108](https://github.com/ayanamist/chrome_installer/releases/tag/158.0.8127.108) | [156.0.8078.114](https://github.com/ayanamist/chrome_installer/releases/tag/156.0.8078.114) |
-| macOS | X64 | [158.0.8127.89](https://github.com/ayanamist/chrome_installer/releases/tag/158.0.8127.89) | [156.0.8078.114](https://github.com/ayanamist/chrome_installer/releases/tag/156.0.8078.114) |
-| macOS | ARM64 | [158.0.8127.89](https://github.com/ayanamist/chrome_installer/releases/tag/158.0.8127.89) | [156.0.8078.129](https://github.com/ayanamist/chrome_installer/releases/tag/156.0.8078.129) |
+| Windows | X86 | [158.0.8127.108](https://github.com/ayanamist/chrome_installer/releases/tag/158.0.8127.108) | [156.0.8078.129](https://github.com/ayanamist/chrome_installer/releases/tag/156.0.8078.129) |
+| Windows | X64 | [158.0.8127.108](https://github.com/ayanamist/chrome_installer/releases/tag/158.0.8127.108) | [156.0.8078.129](https://github.com/ayanamist/chrome_installer/releases/tag/156.0.8078.129) |
+| Windows | ARM64 | [158.0.8127.108](https://github.com/ayanamist/chrome_installer/releases/tag/158.0.8127.108) | [156.0.8078.129](https://github.com/ayanamist/chrome_installer/releases/tag/156.0.8078.129) |
+| macOS | X64 | [158.0.8127.108](https://github.com/ayanamist/chrome_installer/releases/tag/158.0.8127.108) | [156.0.8078.129](https://github.com/ayanamist/chrome_installer/releases/tag/156.0.8078.129) |
+| macOS | ARM64 | [158.0.8127.108](https://github.com/ayanamist/chrome_installer/releases/tag/158.0.8127.108) | [156.0.8078.129](https://github.com/ayanamist/chrome_installer/releases/tag/156.0.8078.129) |
 | Linux | X64 | [158.0.8127.107](https://github.com/ayanamist/chrome_installer/releases/tag/158.0.8127.107) | 官方不提供 |
 | Linux | ARM64 | [158.0.8127.107](https://github.com/ayanamist/chrome_installer/releases/tag/158.0.8127.107) | 官方不提供 |
 <!-- releases:end -->
