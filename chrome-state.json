@@ -14,17 +14,17 @@
     },
     "macos/arm64/stable": {
       "version": "159.0.8154.59",
-      "cohort": "1:1y5:40gx@0.01,40ux@0.5",
+      "cohort": "1:1y5:40yr@0.01,40gx@0.01,40ux@0.5",
       "cohortname": "Stable"
     },
     "macos/x64/extended": {
       "version": "156.0.8078.157",
-      "cohort": "1:z69/40w3:40hr@0.0",
+      "cohort": "1:z69/40w3:",
       "cohortname": "M156 Extended Stable Rollout"
     },
     "macos/x64/stable": {
       "version": "159.0.8154.59",
-      "cohort": "1:1y5:40gx@0.01,40ux@0.5",
+      "cohort": "1:1y5:40yr@0.01,40gx@0.01,40ux@0.5",
       "cohortname": "Stable"
     },
     "windows/arm64/extended": {
