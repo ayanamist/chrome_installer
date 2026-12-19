@@ -14,7 +14,7 @@
     },
     "macos/arm64/stable": {
       "version": "159.0.8154.112",
-      "cohort": "1:1y5/413l:40yr@0.01,40gx@0.01,413x@0.5",
+      "cohort": "1:1y5/413l:413x@0.5",
       "cohortname": "159.0.8154.112 Rollout"
     },
     "macos/x64/extended": {
@@ -24,7 +24,7 @@
     },
     "macos/x64/stable": {
       "version": "159.0.8154.110",
-      "cohort": "1:1y5/413l/413x:40yr@0.01,40gx@0.01",
+      "cohort": "1:1y5/413l/413x:",
       "cohortname": "Control"
     },
     "windows/arm64/extended": {
